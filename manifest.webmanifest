@@ -1,4 +1,8 @@
 {
+  "name": "Al-Cham Translation Office",
+  "short_name": "Al-Cham",
+  "start_url": ".",
+  "display": "standalone",
   "icons": [
     { "src": "img/favicon-192.png", "type": "image/png", "sizes": "192x192" },
     { "src": "img/favicon-512.png", "type": "image/png", "sizes": "512x512" }
