@@ -6,14 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Al Cham Übersetzungsbüro IN BREMEN."
+      content="Al-Cham translation and interpreting office in Bremen — German and Arabic."
     />
 
     <link rel="icon" href="img/favicon.ico" />
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
     <link rel="manifest" href="manifest.webmanifest" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -28,19 +26,22 @@
     ></script>
     <script defer src="js/script.js"></script>
 
-    <title>Al-Cham-Übersetzungsbüro &mdash;ÜBERSETZUNGSBÜRO IN BREMEN</title>
+    <title>Al-Cham Translation Office — Bremen</title>
   </head>
   <body>
     <header class="header">
       <a href="#">
-        <img class="logo" alt="Al-Cham logo " src="img/Al Cham2.png" />
+        <img class="logo" alt="Al-Cham translation office logo" src="img/Al Cham2.png" />
       </a>
       <nav class="main-nav">
         <ul class="main-nav-list">
-          <li><a class="main-nav-link" href="#how">Über Uns</a></li>
-          <li><a class="main-nav-link" href="#meals">Dinstleistungen</a></li>
+          <li><a class="main-nav-link" href="#how" data-i18n="navAbout">About us</a></li>
+          <li><a class="main-nav-link" href="#meals" data-i18n="navServices">Services</a></li>
           
-          <li><a class="main-nav-link nav-cta" href="#cta">Jetzt Kontakt </a></li>
+          <li><a class="main-nav-link nav-cta" href="#cta" data-i18n="navContact">Contact us</a></li>
+          <li class="lang-switch" aria-label="Language">
+            <button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="ar">AR</button>
+          </li>
         </ul>
       </nav>
       <button class="btn-mobile-nav">
@@ -66,31 +67,18 @@
             <h1 class="heading-primary">
               Al-Cham-Übersetzungsbüro
             </h1>
-            <p class="hero-description">
-              ÜBERSETZUNGSBÜRO IN BREMEN <br><br>
-
-              Das Al-Cham in Bremen bietet Ihnen einen zuverlässigen und qualifizierten Dolmetscher- und Übersetzungsservice für Arabisch, Deutsch an. 
-              <br>Unsere Arbeitsweise zeichnet sich durch Qualität, Pünktlichkeit und Schnelligkeit aus. 
-              <br>Personenbezogene Daten behandlen selbstverständlich vertraulich. 
-              <br>Bitte kontaktieren Sie bei Bedarf unseren Kundenservice telefonisch: Telefon Oder alternativ: per E-Mail an Email für Privatkunden und Firmenkunden.
-              Wir bieten 24 Std. Service, auch an Wochenenden. 
-             
-              Wir freuen uns, wenn Sie uns Ihr Vertrauen schenken.<br>
-              Bitte kontaktieren Sie bei Bedarf unseren Kundenservice telefonisch: Telefon 
-              <br> Oder alternativ: per E-Mail an Email für Privatkunden und Firmenkunden.
-            </p>
+            <p class="hero-description" data-i18n="heroText">Translation office in Bremen. Al-Cham offers reliable, qualified interpreting and translation services for Arabic and German. Our work stands for quality, punctuality and speed, and personal data is always treated confidentially. We offer 24-hour service, including weekends, for private and business clients. We look forward to earning your trust.</p>
 
             <a href="#cta" class="btn btn--full margin-right-sm"
-              >kontaktieren</a
+               data-i18n="contactBtn">Contact us</a
             >
-            <a href="#how" class="btn btn--outline"> More info &darr;</a>
+            <a href="#how" class="btn btn--outline" data-i18n="moreInfo">More info &darr;</a>
           </div>
           <div class="hero-img-box">
             <img
-              src="img/first3.png"
+              src="img/first3.jpg"
               class="hero-img"
-              alt=" Women enjoying food, meals in storge containe,
-           and food bowls on a table"
+              alt="Translation office workspace"
             />
           </div>
         </div>
@@ -98,10 +86,10 @@
       <section class="section-meals" id="meals">
       <div class="container grid ">
         <div class="diets">
-          <h3 class="hero-description" > Wir bieten 24 Std. Service, auch an Wochenenden.</h3>
+          <h3 class="hero-description" data-i18n="service24">We offer 24-hour service, including weekends.</h3>
           <ul class="list">
             <li class="list-item">
-              <ion-icon class="list-icon" name="checkmark-outline"></ion-icon><span>Wir sind ganz Deutschland tätig</span>
+              <ion-icon class="list-icon" name="checkmark-outline"></ion-icon><span data-i18n="li1">We work throughout Germany</span>
             </li>
             <li class="list-item">
               <ion-icon class="list-icon" name="checkmark-outline"></ion-icon>
@@ -110,11 +98,11 @@
             </li>
             <li class="list-item">
               <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
-              ><span>Konsekutivdolmetschen</span>
+              ><span data-i18n="li3">Consecutive interpreting</span>
             </li>
             <li class="list-item">
               <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
-              ><span>Simultandolmetschen</span>
+              ><span data-i18n="li4">Simultaneous interpreting</span>
             </li>
             <li class="list-item">
               <ion-icon class="list-icon" name="checkmark-outline"></ion-icon
@@ -130,9 +118,9 @@
 
       <section class="section-how" id="how">
         <div class="container">
-          <span class="subheading">Grundlegende Dienstleistungen</span>
+          <span class="subheading" data-i18n="sub">Core services</span>
           <h2 class="heading-secondary">
-            Wir erbringen diese Dienstleistungen professionell und mit jahrelanger Erfahrung.
+            <span data-i18n="howH">We provide these services professionally, with many years of experience.</span>
           </h2>
         </div>
         <div class="container grid grid--2-cols grid--center-v">
@@ -140,14 +128,14 @@
           <div class="step-text-box">
             <p class="step-number">01</p>
             <h3 class="heading-tertiary">
-              ÜBERSETZEN
+              <span data-i18n="s1h">TRANSLATION</span>
             </h3>
             <p class="step-description">
-              Ihre schriftlichen für die genanntne Übersetzungen jeglicher Urkunden wie zum Beispiel Geburtsurkunden,
+              Ihre schriftlichen für die genannten Übersetzungen jeglicher Urkunden wie zum Beispiel Geburtsurkunden,
                Heiratsurkunden, Scheidungsurkunden und Scheidungsurteilen, Dokumenten, Zeugnissen und ärztlichen Attesten 
                fertige ich zuverlässig und termingerecht an und versehe sie mit einem gerichtlich anerkannten 
-               Beglaubigungsvermerk. Als ermächtigter Übersetzern für die genanntne Sprachen, können wir für Sie von Behörden 
-               anerkannte beglaubigte Übersetzungen in der Sprachkombination die genanntne anfertigen. 
+               Beglaubigungsvermerk. Als ermächtigter Übersetzer für die genannten Sprachen, können wir für Sie von Behörden 
+               anerkannte beglaubigte Übersetzungen in der Sprachkombination die genannten anfertigen. 
                Für Ihre schriftlichen Übersetzungen erstellen wir Ihnen gerne einen Kostenvoranschlag. 
                Bitte setzen Sie sich diesbezüglich mit uns in Verbindung.
             </p>
@@ -156,7 +144,7 @@
             <img
               src="img/uber.jpg"
               class="step-img"
-              alt="iPhone app perferences selction screen "
+              alt="Written translation documents"
             />
           </div>
 
@@ -165,32 +153,32 @@
             <img
               src="img/bild3.jpeg"
               class="step-img"
-              alt="iPhone app meal approving plan screen "
+              alt="Interpreting appointment"
             />
           </div>
           <div class="step-text-box">
             <p class="step-number">02</p>
-            <h3 class="heading-tertiary">DOLMETSCHEN</h3>
+            <h3 class="heading-tertiary"><span data-i18n="s2h">INTERPRETING</span></h3>
             <p class="step-description">
               Dolmetschaufträge bei Notaren, Verhandlungen, Meetings, Geschäftsreisen, Schulungen, Behördengängen, Messen, 
               Tagungen, Arztbesuchen erfülle ich souverän und professionell. Gerne begleite ich Sie bei Ihren Geschäftsreisen 
               und Messen in den arabischen Ländern und betreue Ihre arabischen Gäste und Geschäftspartner in Deutschland. 
-              Wir dolmetschen aus und in unsere Muttersprache Arabisch sowie unseren Heimatdialekt Syrisch(Hocharabisch)
+              Wir dolmetschen aus und in unsere Muttersprache Arabisch sowie unseren Heimatdialekt Syrisch (Hocharabisch)
               und andere arabische Dialekte. Dolmetschaufträge bei Notaren, Verhandlungen, Meetings, Geschäftsreisen, 
               Schulungen, Behördengängen, Messen, Tagungen, Arztbesuchen erfülle ich souverän und professionell.
               Gerne begleite ich Sie bei Ihren Geschäftsreisen und Messen in den arabischen Ländern und betreue 
               Ihre arabischen Gäste und Geschäftspartner in Deutschland. Wir dolmetschen aus und in unsere Muttersprache 
-              Arabisch sowie unseren Heimatdialekt Syrisch(Hocharabisch) und andere arabische Dialekte.
+              Arabisch sowie unseren Heimatdialekt Syrisch (Hocharabisch) und andere arabische Dialekte.
             </p>
           </div>
           <!-- Step 03-->
           <div class="step-text-box">
             <p class="step-number">03</p>
-            <h3 class="heading-tertiary">DIENSTLEISTUNGEN</h3>
+            <h3 class="heading-tertiary"><span data-i18n="s3h">SERVICES</span></h3>
             <p class="step-description">
               Das Al-Cham in Bremen bietet Ihnen einen zuverlässigen und qualifizierten Dolmetscher- und Übersetzungsservice für 
               Arabisch, Deutsch. Unsere Arbeitsweise zeichnet sich durch Qualität, Pünktlichkeit und Schnelligkeit aus.
-               Personenbezogene Daten behandlen selbstverständlich vertraulich. Bitte kontaktieren Sie bei Bedarf unseren 
+               Personenbezogene Daten behandeln selbstverständlich vertraulich. Bitte kontaktieren Sie bei Bedarf unseren 
                Kundenservice telefonisch: Telefon Oder alternativ: per E-Mail an Email für Privatkunden und Firmenkunden.
               Wir bieten 24 Std. Service, auch an Wochenenden. Wir sind in ganz Deutschland tätig
               deutsch-arabisch und arabisch-deutsch und für alle Fachgebiete, Geschäftsbesprechungen, Führungen, Konferenzen
@@ -201,7 +189,7 @@
             <img
               src="img/dol.jpg"
               class="step-img"
-              alt="iPhone app delivery screen "
+              alt="Interpreting services"
             />
           </div>
            
@@ -210,12 +198,12 @@
             <img
               src="img/bild5.jpeg"
               class="step-img"
-              alt="iPhone app meal approving plan screen "
+              alt="Interpreting appointment"
             />
           </div>
           <div class="step-text-box">
             <p class="step-number">04</p>
-            <h3 class="heading-tertiary">KOSTENVORANSCLAG</h3>
+            <h3 class="heading-tertiary"><span data-i18n="s4h">FREE QUOTE</span></h3>
             <p class="step-description">
               Ein kostenfreies Angebot für alle Urkunden und Fachübersetzungen anfordern, wie auch für Übersetzungen von Webseiten, 
               Korrektorate/Lektorate, Transkriptionen oder Vertonungen. 
@@ -228,24 +216,23 @@
         <div class="container">
           <div class="cta">
             <div class="cta-text-box">
-              <h2 class="heading-secondary">Herzlich Willkommen!</h2>
+              <h2 class="heading-secondary" data-i18n="welcome">Welcome!</h2>
               <p class="cta-text">
-                ÜBERSETZUNGSBÜRO IN BREMEN
-              </p>
+                <span data-i18n="ctaSub">Translation office in Bremen</span></p>
 
-              <form class="cta-form" id="cta" action="#">
+              <form class="cta-form" id="cta" novalidate>
                 <div>
-                  <label for="full-name">Name</label>
+                  <label for="full-name" data-i18n="nameLabel">Name</label>
                   <input
                     type="text"
                     name="name"
                     id="full-name"
-                    placeholder="Your Name"
+                    placeholder="Your name" data-i18n-placeholder="namePh"
                     required
                   />
                 </div>
                 <div>
-                  <label for="email">Email Adresse</label>
+                  <label for="email" data-i18n="emailLabel">Email address</label>
                   <input
                     type="email"
                     name="email"
@@ -255,9 +242,9 @@
                   />
                 </div>
                 <div>
-                  <label for="select-where"> Where did you hear from us?</label>
+                  <label for="select-where" data-i18n="hearLabel">Where did you hear about us?</label>
                   <select id="select-where" required>
-                    <option value="">Please chosse one option:</option>
+                    <option value="" data-i18n="choose">Please choose one option:</option>
                     <option value="friends">Friends and family</option>
                     <option value="youtube">YouTube video</option>
                     <option value="podcast">Podcast</option>
@@ -265,13 +252,14 @@
                     <option value="others">Others</option>
                   </select>
                 </div>
-                <button class="btn">Send</button>
+                <button class="btn" type="submit" data-i18n="send">Send</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
               </form>
             </div>
             <div
               class="cta-img-box"
               role="img"
-              aria-label="Woman enjoying food"
+              aria-label="Contact the translation office"
             ></div>
           </div>
         </div>
@@ -281,7 +269,7 @@
       <div class="container grid grid--footer">
         <div class="logo-col">
           <a href="#" class="footer-logo">
-            <img class="logo" alt="M&Nfood logo" src="img/Al Cham2.png" />
+            <img class="logo" alt="Al-Cham translation office logo" src="img/Al Cham2.png" />
           </a>
 
           <ul class="social-links">
@@ -324,15 +312,15 @@
         </div>
 
         <div class="address-col">
-          <p class="footer-heading">Contact us</p>
+          <p class="footer-heading" data-i18n="contactUs">Contact us</p>
           <address class="contacts">
             <p class="address">
               Anschrift: Daniel-von-Bören-Str. 23-25 28195 Bremen
             </p>
             <p>
-              <a class="footer-link" href="tel:415-201-6370">Mobil: 015753607063</a
+              <a class="footer-link" href="tel:+4915753607063">Mobil: 015753607063</a
               ><br />
-              <a class="footer-link" href="mailto:hello@omnifood.com"
+              <a class="footer-link" href="mailto:uebersetzungsbuero@hotmail.com"
                 >uebersetzungsbuero@hotmail.com</a
               >
             </p>
@@ -344,7 +332,7 @@
         <nav class="nav-col">
           <p class="footer-heading">Übersetzungsbüro</p>
           <ul class="footer-nav">
-            <li><a class="footer-link" href="#">About Al-Cham</a></li>
+            <li><a class="footer-link" href="#" data-i18n="aboutAl">About Al-Cham</a></li>
             <li><a class="footer-link" href="#">Name und Rechtsform: Al-Cham </a></li>
             <li><a class="footer-link" href="#">Inhaber: Riyad Safrah</a></li>
             <li><a class="footer-link" href="#">Geschäftsführer: Riyad Safrah</a></li>
