@@ -4,6 +4,8 @@
 
 Responsive one-page website for a German–Arabic translation and interpreting office in Bremen, with an EN/DE/AR language switcher (English default, Arabic RTL).
 
+▶️ Live demo: https://murhaf2211.github.io/al-cham/
+
 ![Screenshot](docs-screenshot.png)
 
 ## About the project
@@ -29,4 +31,3 @@ Open `index.html` in a browser, or serve the folder with any static server, e.g.
 
 - Translate the long German service descriptions into EN/AR as well
 - Real form backend / mailto composition
-- GitHub Pages live demo
