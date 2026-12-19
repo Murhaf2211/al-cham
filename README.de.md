@@ -4,11 +4,13 @@
 
 Responsive One-Page-Website für ein deutsch-arabisches Übersetzungs- und Dolmetscherbüro in Bremen, mit EN/DE/AR-Sprachumschalter (Englisch Standard, Arabisch RTL).
 
+▶️ Live demo: https://murhaf2211.github.io/al-cham/
+
 ![Screenshot](docs-screenshot.png)
 
 ## Über das Projekt
 
-Website eines realen Kleinunternehmens mit HTML, CSS und Vanilla JavaScript: Hero, Dienstleistungen (Übersetzen, Dolmetschen, Kostenvoranschlag), Kontaktbereich und Footer mit der Büroadresse. Das Kontaktformular ist eine Frontend-Demo mit Validierung — es sendet und speichert nichts; Kontakt erfolgt telefonisch oder per E-Mail.
+Website eines realen Kleinunternehmens mit HTML, CSS und Vanilla JavaScript: Hero, Dienstleistungen (Übersetzen, Dolmetschen, Kostenvoranschlag), Kontaktbereich und Footer mit der Büroadresse. Das Kontaktformular ist eine Front-end-Demo mit Validierung — es sendet und speichert nichts; Kontakt erfolgt telefonisch oder per E-Mail.
 
 ## Funktionen
 
@@ -27,6 +29,5 @@ HTML5, CSS3 (Flexbox/Grid, Media Queries), Vanilla JavaScript.
 
 ## Mögliche Erweiterungen
 
-- Lange deutsche Leistungsbeschreibungen ebenfalls EN/AR übersetzen
+- Die langen deutschen Leistungsbeschreibungen ebenfalls auf EN/AR übersetzen
 - Echtes Formular-Backend
-- GitHub-Pages-Live-Demo
